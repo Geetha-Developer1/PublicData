@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PublicData/PublicAccessMain.csproj" />
+  <Project Path="publicDatalibrary/publicDatalibrary.csproj" />
+</Solution>
